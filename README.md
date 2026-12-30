@@ -6,8 +6,6 @@
 
 **An online MMO in Unreal Engine 5.9, built with AI agents.**
 
-[Watch the video](https://youtu.be/q_KPwp2OXBM) · [Play it on itch.io](https://witnesstodark.itch.io/the-broken-sky) · [How it was made](docs/HISTORY.md) · [Build the project](docs/BUILDING.md) · [Help out](#build-it-with-me)
-
 </div>
 
 You wake up in Dawnglade, a farming village at the edge of a rift. Learn to fight, find a mount and ride up to Highcrown, the city on the plateau. The fastest way back down is to jump off the wall with a glider.
