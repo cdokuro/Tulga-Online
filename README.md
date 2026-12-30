@@ -2,7 +2,7 @@
 
 <a href="https://witnesstodark.itch.io/the-broken-sky"><img src="docs/media/readme/film.webp" alt="The Broken Sky: riding into Hewnwood, gliding over the rift, a fight, the river, the city and the barley at sunset" width="100%"></a>
 
-<h1>World of Oldcraft: The Broken Sky</h1>
+<h1>Tulga 2 Online</h1>
 
 **An online MMO in Unreal Engine 5.9, built with AI agents.**
 
